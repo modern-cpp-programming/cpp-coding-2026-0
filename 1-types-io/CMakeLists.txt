@@ -1,0 +1,8 @@
+add_executable(circle circle.cpp)
+add_executable(sphere sphere.cpp)
+add_executable(circle-format circle-format.cpp)
+add_executable(sphere-format sphere-format.cpp)
+add_executable(format-error format-error.cpp)
+add_executable(admin admin.cpp)
+add_executable(admin-cin admin-cin.cpp)
+add_executable(ub-uninitialized-value ub-uninitialized-value.cpp)

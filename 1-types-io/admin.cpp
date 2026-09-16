@@ -1,0 +1,34 @@
+// File: admin.cpp
+
+#include <cmath>
+#include <format>
+#include <iostream>
+#include <string>
+
+int main() {
+  std::string first_name{"Tayu"};
+  std::string last_name{"Lo"};
+
+  char gender{'M'};
+
+  int birth_year{1954};
+  int birth_month{7};
+  int birth_day{20};
+  std::string weekday{"Tuesday"};
+
+  int c_score{50};
+  int music_score{99};
+  int medicine_score{78};
+
+  double mean{(c_score + music_score + medicine_score) / 3.0};
+  double sd{std::sqrt((std::pow(c_score - mean, 2) +
+      std::pow(music_score - mean, 2) +
+      std::pow(medicine_score - mean, 2)) / 3.0)};
+
+  std::cout << std::format("{}\t{}\t{}\n", first_name, last_name, gender);
+  std::cout << std::format("{}-{}-{}\t{:.3}.\n", birth_month, birth_day, birth_year, weekday);
+  std::cout << std::format("{}\t{}\t{}\n", c_score, music_score, medicine_score);
+  std::cout << std::format("{:.1f}\t{:.2f}\n", mean, sd);
+
+  return 0;
+}
