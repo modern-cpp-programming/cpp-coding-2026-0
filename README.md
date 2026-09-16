@@ -18,28 +18,18 @@ cpp-coding-2026-0/
 ## 环境要求
 
 - 编译器：GCC 13+（支持 C++20），推荐 GCC 16
-- 构建工具：CMake 3.20+（可选，单文件可直接用 g++ 编译）
-- 编辑器：VSCode（推荐安装 C/C++、CMake Tools 扩展）
+- 编辑器：VSCode（推荐安装 C/C++ 扩展）
 
 ## 编译与运行
 
-### 单文件直接编译
+当前各讲的源文件均为独立单文件，直接使用 `g++` 编译即可：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra -o hello hello.cpp
 ./hello
 ```
 
-### 使用 CMake（多文件夹项目）
-
-```bash
-# 配置与构建
-cmake -B build
-cmake --build build
-
-# 运行某个可执行文件
-./build/1-types-io/circle
-```
+> **计划**：CMake 构建配置将在 `2-if-for-array` 章节中引入，届时将通过顶层 `CMakeLists.txt` 以 `add_subdirectory` 方式统一管理各讲的多文件构建。
 
 ## 课程内容
 
