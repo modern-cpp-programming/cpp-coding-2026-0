@@ -9,7 +9,8 @@ cpp-coding-2026-0/
 ├── .vscode/              # VSCode 项目配置
 ├── 0-intro/              # 第 0 讲：入门简介
 │   ├── hello.cpp         # 第一个 C++ 程序
-│   └── guess-number-qt/  # Qt 猜数字游戏
+│   ├── guess-number-qt/  # Qt 猜数字游戏
+│   └── pdf/               # 各源文件导出的 PDF（含合并版）
 ├── 1-types-io/           # 第 1 讲：变量、类型与输入输出
 │   └── pdf/               # 各源文件导出的 PDF（含合并版）
 ├── .gitignore
@@ -42,6 +43,14 @@ g++ -std=c++20 -Wall -Wextra -o hello hello.cpp
 ## 各讲源文件顺序与 PDF 导出
 
 每讲的 `.cpp` 源文件按讲义中的出现顺序排列，并逐个导出为 PDF（含语法高亮），同时按相同顺序合并为一个 PDF，保存在各讲目录的 `pdf/` 子目录中。
+
+### 0-intro
+
+| 顺序 | 源文件 | 单独 PDF |
+|------|--------|----------|
+| 1 | `hello.cpp` | `pdf/hello.pdf` |
+
+合并版：`pdf/0-intro.pdf`
 
 ### 1-types-io
 
