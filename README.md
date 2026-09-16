@@ -11,6 +11,7 @@ cpp-coding-2026-0/
 │   ├── hello.cpp         # 第一个 C++ 程序
 │   └── guess-number-qt/  # Qt 猜数字游戏
 ├── 1-types-io/           # 第 1 讲：变量、类型与输入输出
+│   └── pdf/               # 各源文件导出的 PDF（含合并版）
 ├── .gitignore
 └── README.md
 ```
@@ -37,6 +38,25 @@ g++ -std=c++20 -Wall -Wextra -o hello hello.cpp
 |------|------|------|
 | 0 | `0-intro/` | 环境搭建、第一个程序、Qt 入门 |
 | 1 | `1-types-io/` | 变量与类型、`std::cout` / `std::format`、`std::cin`、未定义行为（UB） |
+
+## 各讲源文件顺序与 PDF 导出
+
+每讲的 `.cpp` 源文件按讲义中的出现顺序排列，并逐个导出为 PDF（含语法高亮），同时按相同顺序合并为一个 PDF，保存在各讲目录的 `pdf/` 子目录中。
+
+### 1-types-io
+
+| 顺序 | 源文件 | 单独 PDF |
+|------|--------|----------|
+| 1 | `circle.cpp` | `pdf/circle.pdf` |
+| 2 | `sphere.cpp` | `pdf/sphere.pdf` |
+| 3 | `circle-format.cpp` | `pdf/circle-format.pdf` |
+| 4 | `sphere-format.cpp` | `pdf/sphere-format.pdf` |
+| 5 | `format-error.cpp` | `pdf/format-error.pdf` |
+| 6 | `admin.cpp` | `pdf/admin.pdf` |
+| 7 | `admin-cin.cpp` | `pdf/admin-cin.pdf` |
+| 8 | `ub-uninitialized-value.cpp` | `pdf/ub-uninitialized-value.pdf` |
+
+合并版：`pdf/1-types-io.pdf`
 
 ## 编码规范
 
