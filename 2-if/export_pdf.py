@@ -14,9 +14,9 @@ PDF_DIR.mkdir(exist_ok=True)
 CPP_FILES = [
     "min-of-two.cpp",
     "min-of-three.cpp",
-    "declare-outside.cpp",
-    "declare-inside.cpp",
-    "if-init.cpp",
+    "adult-outside.cpp",
+    "adult-inside.cpp",
+    "adult-if-init.cpp",
     "leap-if-else.cpp",
     "leap-nested.cpp",
     "leap-elseif.cpp",

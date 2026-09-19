@@ -8,9 +8,9 @@
 |------|--------|------|----------|
 | 1 | `min-of-two.cpp` | 求两个整数的最小值，演示 `if-else` 基本结构 | [min-of-two](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
 | 2 | `min-of-three.cpp` | 求三个整数的最小值，演示嵌套 `if-else` | [min-of-three](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
-| 3 | `declare-outside.cpp` | 写法一：变量声明在 `if` 外部（作用域泄漏问题） | [adult-outside](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
-| 4 | `declare-inside.cpp` | 写法二：变量声明在 `if` 分支内部（无泄漏但重复计算） | [adult-inside](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
-| 5 | `if-init.cpp` | 写法三：`if` 带初始化器（C++17，作用域最小化） | [adult-if-init](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
+| 3 | `adult-outside.cpp` | 写法一：变量声明在 `if` 外部（作用域泄漏问题） | [adult-outside](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
+| 4 | `adult-inside.cpp` | 写法二：变量声明在 `if` 分支内部（无泄漏但重复计算） | [adult-inside](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
+| 5 | `adult-if-init.cpp` | 写法三：`if` 带初始化器（C++17，作用域最小化） | [adult-if-init](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
 | 6 | `leap-if-else.cpp` | 嵌套 `if-else` 判断闰年，引入 `bool` 标志变量 | [leap-if-else](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
 | 7 | `leap-nested.cpp` | 嵌套 `if-else` 从特殊到一般判断闰年 | [leap-nested](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |
 | 8 | `leap-elseif.cpp` | `else if` 链判断闰年，层次更浅更易读 | [leap-elseif](https://njusecourse.feishu.cn/wiki/UyiWwh9qaiXkeekffCXcZWGqnyh) |

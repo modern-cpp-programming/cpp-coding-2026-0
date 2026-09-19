@@ -1,4 +1,4 @@
-// File: if-init.cpp
+// File: adult-if-init.cpp
 // Way 3: if statement with initializer (C++17).
 // The scope of years covers the whole if-else statement,
 // and ends right after it.
