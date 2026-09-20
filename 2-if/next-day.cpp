@@ -1,6 +1,5 @@
 // File: next-day.cpp
 // Input a date (year month day), print the next day's date.
-// Functions have not been introduced yet, so all logic is in main().
 
 #include <format>
 #include <iostream>
@@ -12,7 +11,6 @@ int main() {
   std::cin >> year >> month >> day;
 
   // Days in the current month: an if-else chain
-  // (the same problem is solved with switch in Section 7.2)
   bool leap{(year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)};
   int days{};
   if (month == 2) {
@@ -21,12 +19,6 @@ int main() {
     days = 30;
   } else {
     days = 31;
-  }
-
-  // Validate the date before advancing
-  if (month < 1 || month > 12 || day < 1 || day > days) {
-    std::cout << std::format("invalid date\n");
-    return 0;
   }
 
   // Advance to the next day: roll over the month first, then the year

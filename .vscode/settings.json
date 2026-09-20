@@ -1,9 +1,11 @@
 {
-	"cmake.sourceDirectory": "D:/Courses/cpp/cpp-coding-2026/0-intro/guess-number-qt",
-	"cmake.buildDirectory": "${workspaceFolder}/0-intro/guess-number-qt/build",
+	"cmake.sourceDirectory": "D:/Courses/cpp/cpp-coding-2026-0/0-intro/guess-number-qt",
+	"cmake.buildDirectory": "${workspaceFolder}/build",
 	"cmake.configureSettings": {
 		"CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
 	},
 	"C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
-	"C_Cpp.default.compileCommands": "${workspaceFolder}/0-intro/guess-number-qt/build/compile_commands.json"
+	"C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+	"C_Cpp.default.cppStandard": "c++20",
+	"C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json"
 }
