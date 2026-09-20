@@ -1,4 +1,4 @@
-// File: adult-outside.cpp
+// File: declare-outside.cpp
 // Way 1: years is declared outside the if statement.
 // Its scope covers the rest of main(), which may cause misuse.
 
