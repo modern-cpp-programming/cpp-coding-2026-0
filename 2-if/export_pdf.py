@@ -18,7 +18,7 @@ CPP_FILES = [
     "adult-inside.cpp",
     "adult-if-init.cpp",
     "leap-if-else.cpp",
-    "leap-nested.cpp",
+    "leap-else-if.cpp",
     "leap-elseif.cpp",
     "leap.cpp",
     "next-day.cpp",
