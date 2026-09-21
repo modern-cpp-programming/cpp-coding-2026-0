@@ -22,17 +22,17 @@ int main() {
       days = leap ? 29 : 28;
       break;
     }
-    
+
     case 4:
-      [[fallthrough]]
+      [[fallthrough]];
     case 6:
-      [[fallthrough]]
+      [[fallthrough]];
     case 9:
-      [[fallthrough]]
+      [[fallthrough]];
     case 11:
       days = 30;
       break;
-      
+
     default:
       days = 31;
       break;
