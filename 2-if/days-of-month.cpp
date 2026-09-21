@@ -8,9 +8,7 @@
 int main() {
   int year{};
   int month{};
-
-  // We assume that 1 <= month <= 12.
-  std::cin >> year >> month;
+  std::cin >> year >> month;  // We assume that 1 <= month <= 12.
 
   int days{};
 
@@ -24,14 +22,17 @@ int main() {
       days = leap ? 29 : 28;
       break;
     }
-
+    
     case 4:
+      [[fallthrough]]
     case 6:
+      [[fallthrough]]
     case 9:
+      [[fallthrough]]
     case 11:
       days = 30;
       break;
-
+      
     default:
       days = 31;
       break;

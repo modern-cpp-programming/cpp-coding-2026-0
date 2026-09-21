@@ -8,14 +8,14 @@ int main() {
   std::cin >> year;
 
   bool leap{false};
-  if (year % 400 == 0) {
-    leap = true;
-  } else if (year % 100 == 0) {
+  if (year % 4 != 0) {
     leap = false;
-  } else if (year % 4 == 0) {
-    leap = true;
+  } else if (year % 100 != 0) {
+    leap = true;  // year % 4 == 0 and year % 100 != 0
+  } else if (year % 400 != 0) {
+    leap = false;
   } else {
-    leap = false;
+    leap = true;  // year % 400 == 0
   }
 
   if (leap) {

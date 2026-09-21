@@ -1,4 +1,4 @@
-// File: declare-inside.cpp
+// File: adult-inside.cpp
 // Way 2: years is declared inside each branch of the if statement.
 // No leakage, but the two branches cannot share one variable.
 

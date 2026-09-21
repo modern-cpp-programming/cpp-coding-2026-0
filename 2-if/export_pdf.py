@@ -22,7 +22,10 @@ CPP_FILES = [
     "leap-elseif.cpp",
     "leap.cpp",
     "next-day.cpp",
+    "days-of-month-verbose.cpp",
+    "days-of-month-fallthrough.cpp",
     "days-of-month.cpp",
+    "temperature-control-outside.cpp",
     "temperature-control.cpp",
 ]
 

@@ -1,5 +1,6 @@
 // File: next-day.cpp
 // Input a date (year month day), print the next day's date.
+// Functions have not been introduced yet, so all logic is in main().
 
 #include <format>
 #include <iostream>
