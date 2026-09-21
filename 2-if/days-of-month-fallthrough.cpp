@@ -31,6 +31,7 @@ int main() {
       days = 31;
       break;
   }
+
   std::cout << std::format("{}/{} has {} days\n", year, month, days);
 
   return 0;
