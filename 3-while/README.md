@@ -16,3 +16,20 @@
 | 8 | `binary-search.cpp` | 有序数组二分查找，返回 `key` 的下标，`-1` 表示未找到 | [binary-search](https://njusecourse.feishu.cn/wiki/Xt5XwgZCCiPyugkg2kFch9z4nsd#doxcnwdEVq9ifAVHkBQGj4QhZxg) |
 | 9 | `binary-search-leftmost.cpp` | 二分查找变体：找到 `key` 后继续向左搜索，返回最左端下标 | [binary-search-leftmost](https://njusecourse.feishu.cn/wiki/Xt5XwgZCCiPyugkg2kFch9z4nsd#doxcnkj9XVZ2NgoWF3fDQDEX5cj) |
 | 10 | `josephus.cpp` | 约瑟夫环问题模拟，引入 `std::vector<bool>` 记录圈内状态 | [josephus](https://njusecourse.feishu.cn/wiki/Xt5XwgZCCiPyugkg2kFch9z4nsd#doxcnMHv2CaK5fFOLY6IftHaIHf) |
+
+## PDF 导出
+
+各源文件按上表顺序导出为带语法高亮的单独 PDF（`pandoc` + `xelatex`，`-std=c++20` 源码），并合并为 `pdf/3-while.pdf`。
+
+| 顺序 | 单独 PDF | 合并 PDF |
+|------|----------|----------|
+| 1 | `pdf/euclid.pdf` | `pdf/3-while.pdf` |
+| 2 | `pdf/euclid-bruteforce.pdf` | `pdf/3-while.pdf` |
+| 3 | `pdf/euclid-while-decl-wrong.pdf` | `pdf/3-while.pdf` |
+| 4 | `pdf/fib.pdf` | `pdf/3-while.pdf` |
+| 5 | `pdf/digits-while.pdf` | `pdf/3-while.pdf` |
+| 6 | `pdf/digits-do-while.pdf` | `pdf/3-while.pdf` |
+| 7 | `pdf/palindrome.pdf` | `pdf/3-while.pdf` |
+| 8 | `pdf/binary-search.pdf` | `pdf/3-while.pdf` |
+| 9 | `pdf/binary-search-leftmost.pdf` | `pdf/3-while.pdf` |
+| 10 | `pdf/josephus.pdf` | `pdf/3-while.pdf` |
