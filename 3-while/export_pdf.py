@@ -20,8 +20,8 @@ CPP_FILES = [
     "digits-do-while.cpp",
     "palindrome.cpp",
     "binary-search.cpp",
+    "binary-search-array.cpp",
     "binary-search-leftmost.cpp",
-    "josephus.cpp",
 ]
 
 def cpp_to_pdf(cpp_path: Path, pdf_path: Path) -> None:

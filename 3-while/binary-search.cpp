@@ -1,29 +1,28 @@
 // File: binary-search.cpp
 
-#include <array>
 #include <format>
 #include <iostream>
 
 int main() {
-    constexpr std::array<int, 10> dictionary{1, 1, 2, 3, 5, 8, 13, 21, 34, 55};
+    const int dictionary[]{1, 1, 2, 3, 5, 8, 13, 21, 34, 55};
 
     int key{};
     std::cin >> key;
 
     int low{0};
-    int high{static_cast<int>(dictionary.size()) - 1};
+    int high{sizeof(dictionary) / sizeof(dictionary[0]) - 1};
 
     int index{-1};  // -1: sentinel for "not found" (never a valid index)
     while (low <= high) {
         int mid{low + (high - low) / 2};
 
-        if (key > dictionary.at(mid)) {
+        if (key > dictionary[mid]) {
             low = mid + 1;
-        } else if (key < dictionary.at(mid)) {
+        } else if (key < dictionary[mid]) {
             high = mid - 1;
-        } else {  // key == dictionary.at(mid)
+        } else {  // key == dictionary[mid]
             index = mid;
-            break;  // what if `break` is removed? see Section 6.2.3
+            break;
         }
     }
 
