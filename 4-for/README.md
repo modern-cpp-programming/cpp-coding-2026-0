@@ -17,3 +17,21 @@
 | 9 | `primes-sqrt.cpp` | 试除范围缩小到 `sqrt(i)`（`j * j <= i`），存在有符号整数溢出 UB | [primes-sqrt](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcnDHbcx19pxGRtoPchZdJ1Ib) |
 | 10 | `primes.cpp` | 最终版：用 `j <= i / j` 避免溢出，输出 `2..n` 之间所有素数 | [primes](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcnoVwssvqPOCdcnPYlAETroh) |
 | 11 | `selection-sort.cpp` | 选择排序：每轮在未排序段选最小值下标并交换，双重 `for` 嵌套 | [selection-sort](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcn3UYDfU1LoLuQWqYVjpmyBe) |
+
+## PDF 导出
+
+各源文件按上表顺序导出为带语法高亮的单独 PDF（`pandoc` + `xelatex`，`-std=c++20` 源码），并合并为 `pdf/4-for.pdf`。
+
+| 顺序 | 单独 PDF | 合并 PDF |
+|------|----------|----------|
+| 1 | `pdf/min-array-while.pdf` | `pdf/4-for.pdf` |
+| 2 | `pdf/min-array-for.pdf` | `pdf/4-for.pdf` |
+| 3 | `pdf/min-array-input-known-size.pdf` | `pdf/4-for.pdf` |
+| 4 | `pdf/min-array-input-unknown-size.pdf` | `pdf/4-for.pdf` |
+| 5 | `pdf/palindrome-for.pdf` | `pdf/4-for.pdf` |
+| 6 | `pdf/stars.pdf` | `pdf/4-for.pdf` |
+| 7 | `pdf/primes-bf.pdf` | `pdf/4-for.pdf` |
+| 8 | `pdf/primes-break.pdf` | `pdf/4-for.pdf` |
+| 9 | `pdf/primes-sqrt.pdf` | `pdf/4-for.pdf` |
+| 10 | `pdf/primes.pdf` | `pdf/4-for.pdf` |
+| 11 | `pdf/selection-sort.pdf` | `pdf/4-for.pdf` |
