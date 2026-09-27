@@ -22,6 +22,9 @@ CPP_FILES = [
     "binary-search.cpp",
     "binary-search-array.cpp",
     "binary-search-leftmost.cpp",
+    "josephus-vector-int.cpp",
+    "josephus-vector-bool.cpp",
+    "josephus-formula.cpp",
 ]
 
 def cpp_to_pdf(cpp_path: Path, pdf_path: Path) -> None:

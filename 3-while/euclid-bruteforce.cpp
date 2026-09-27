@@ -3,18 +3,18 @@
 #include <iostream>
 
 int main() {
-    int a{};
-    int b{};
-    std::cin >> a >> b;
+  int a{};
+  int b{};
+  std::cin >> a >> b;
 
-    int d{std::min(a, b)};
-    while (d >= 1) {
-        if (a % d == 0 && b % d == 0) {
-            break;   // d is a common divisor
-        }
-        --d;
+  int d{std::min(a, b)};
+  while (d >= 1) {
+    if (a % d == 0 && b % d == 0) {
+      break;   // d is a common divisor
     }
+    --d;
+  }
 
-    std::cout << "gcd: " << d << '\n';
-    return 0;
+  std::cout << "gcd: " << d << '\n';
+  return 0;
 }
