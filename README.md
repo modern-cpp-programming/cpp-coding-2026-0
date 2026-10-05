@@ -10,9 +10,17 @@ cpp-coding-2026-0/
 ├── 0-intro/              # 第 0 讲：入门简介
 │   ├── hello.cpp         # 第一个 C++ 程序
 │   ├── guess-number-qt/  # Qt 猜数字游戏
-│   └── pdf/               # 各源文件导出的 PDF（含合并版）
+│   └── pdf/              # 各源文件导出的 PDF（含合并版）
 ├── 1-types-io/           # 第 1 讲：变量、类型与输入输出
-│   └── pdf/               # 各源文件导出的 PDF（含合并版）
+│   └── pdf/              # 各源文件导出的 PDF（含合并版）
+├── 2-if/                 # 第 2 讲：分支与逻辑表达式
+│   └── pdf/              # 各源文件导出的 PDF（含合并版）
+├── 3-while/              # 第 3 讲：循环与容器入门
+│   └── pdf/              # 各源文件导出的 PDF（含合并版）
+├── 4-for/                # 第 4 讲：for 循环语句
+│   └── pdf/              # 各源文件导出的 PDF（含合并版）
+├── 7-udt/                # 第 7 讲：用户定义类型
+│   └── pdf/              # 各源文件导出的 PDF（含合并版）
 ├── .gitignore
 └── README.md
 ```
@@ -39,6 +47,10 @@ g++ -std=c++20 -Wall -Wextra -o hello hello.cpp
 |------|------|------|
 | 0 | `0-intro/` | 环境搭建、第一个程序、Qt 入门 |
 | 1 | `1-types-io/` | 变量与类型、`std::cout` / `std::format`、`std::cin`、未定义行为（UB） |
+| 2 | `2-if/` | 分支结构（`if`/`else`、`switch`/`case`）与逻辑表达式 |
+| 3 | `3-while/` | 循环结构（`while` / `do-while`）与容器入门（`std::string`、`std::vector`、`std::array`） |
+| 4 | `4-for/` | `for` 循环语句、数组遍历、素数枚举、选择排序 |
+| 7 | `7-udt/` | 用户定义类型（`enum class`、`struct`、`class`）、invariant 与封装 |
 
 ## 各讲源文件顺序与 PDF 导出
 
@@ -66,6 +78,76 @@ g++ -std=c++20 -Wall -Wextra -o hello hello.cpp
 | 8 | `ub-uninitialized-value.cpp` | `pdf/ub-uninitialized-value.pdf` |
 
 合并版：`pdf/1-types-io.pdf`
+
+### 2-if
+
+| 顺序 | 源文件 | 单独 PDF |
+|------|--------|----------|
+| 1 | `min-of-two.cpp` | `pdf/min-of-two.pdf` |
+| 2 | `min-of-three.cpp` | `pdf/min-of-three.pdf` |
+| 3 | `adult-outside.cpp` | `pdf/adult-outside.pdf` |
+| 4 | `adult-inside.cpp` | `pdf/adult-inside.pdf` |
+| 5 | `adult-if-init.cpp` | `pdf/adult-if-init.pdf` |
+| 6 | `leap-if-else.cpp` | `pdf/leap-if-else.pdf` |
+| 7 | `leap-else-if.cpp` | `pdf/leap-else-if.pdf` |
+| 8 | `leap-elseif.cpp` | `pdf/leap-elseif.pdf` |
+| 9 | `leap.cpp` | `pdf/leap.pdf` |
+| 10 | `next-day.cpp` | `pdf/next-day.pdf` |
+| 11 | `days-of-month-verbose.cpp` | `pdf/days-of-month-verbose.pdf` |
+| 12 | `days-of-month-fallthrough.cpp` | `pdf/days-of-month-fallthrough.pdf` |
+| 13 | `days-of-month.cpp` | `pdf/days-of-month.pdf` |
+| 14 | `temperature-control-outside.cpp` | `pdf/temperature-control-outside.pdf` |
+| 15 | `temperature-control.cpp` | `pdf/temperature-control.pdf` |
+
+合并版：`pdf/2-if.pdf`
+
+### 3-while
+
+| 顺序 | 源文件 | 单独 PDF |
+|------|--------|----------|
+| 1 | `euclid.cpp` | `pdf/euclid.pdf` |
+| 2 | `euclid-bruteforce.cpp` | `pdf/euclid-bruteforce.pdf` |
+| 3 | `euclid-while-decl-wrong.cpp` | `pdf/euclid-while-decl-wrong.pdf` |
+| 4 | `fib.cpp` | `pdf/fib.pdf` |
+| 5 | `digits-while.cpp` | `pdf/digits-while.pdf` |
+| 6 | `digits-do-while.cpp` | `pdf/digits-do-while.pdf` |
+| 7 | `palindrome.cpp` | `pdf/palindrome.pdf` |
+| 8 | `binary-search.cpp` | `pdf/binary-search.pdf` |
+| 9 | `binary-search-array.cpp` | `pdf/binary-search-array.pdf` |
+| 10 | `binary-search-leftmost.cpp` | `pdf/binary-search-leftmost.pdf` |
+| 11 | `josephus-vector-int.cpp` | `pdf/josephus-vector-int.pdf` |
+| 12 | `josephus-vector-bool.cpp` | `pdf/josephus-vector-bool.pdf` |
+| 13 | `josephus-formula.cpp` | `pdf/josephus-formula.pdf` |
+
+合并版：`pdf/3-while.pdf`
+
+### 4-for
+
+| 顺序 | 源文件 | 单独 PDF |
+|------|--------|----------|
+| 1 | `min-array-while.cpp` | `pdf/min-array-while.pdf` |
+| 2 | `min-array-for.cpp` | `pdf/min-array-for.pdf` |
+| 3 | `min-array-input-known-size.cpp` | `pdf/min-array-input-known-size.pdf` |
+| 4 | `min-array-input-unknown-size.cpp` | `pdf/min-array-input-unknown-size.pdf` |
+| 5 | `palindrome-for.cpp` | `pdf/palindrome-for.pdf` |
+| 6 | `stars.cpp` | `pdf/stars.pdf` |
+| 7 | `primes-bf.cpp` | `pdf/primes-bf.pdf` |
+| 8 | `primes-break.cpp` | `pdf/primes-break.pdf` |
+| 9 | `primes-sqrt.cpp` | `pdf/primes-sqrt.pdf` |
+| 10 | `primes.cpp` | `pdf/primes.pdf` |
+| 11 | `selection-sort.cpp` | `pdf/selection-sort.pdf` |
+
+合并版：`pdf/4-for.pdf`
+
+### 7-udt
+
+| 顺序 | 源文件 | 单独 PDF |
+|------|--------|----------|
+| 1 | `game-of-life-cell.cpp` | `pdf/game-of-life-cell.pdf` |
+| 2 | `game-of-life-position.cpp` | `pdf/game-of-life-position.pdf` |
+| 3 | `game-of-life-board.cpp` | `pdf/game-of-life-board.pdf` |
+
+合并版：`pdf/7-udt.pdf`
 
 ## 编码规范
 
