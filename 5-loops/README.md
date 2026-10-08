@@ -17,3 +17,21 @@
 | 9 | `bubble-sort-optimized.cpp` | 冒泡排序优化：`has_swap` 标记，某轮无交换即提前 `break` | [bubble-sort-optimized](https://njusecourse.feishu.cn/wiki/EbV2wu0VLidff8kwPw9cWLk7n5b#doxcnAaLk8vqMfhXoRsKLkv32tg) |
 | 10 | `matrix-saddle.cpp` | 矩阵鞍点：分别标记行最大与列最小，同时满足者用方括号输出 | [matrix-saddle](https://njusecourse.feishu.cn/wiki/EbV2wu0VLidff8kwPw9cWLk7n5b#doxcn4YeKCaFxX9lLA0KUFKuOAh) |
 | 11 | `gobang.cpp` | 五子棋：`do-while` 主循环，打印棋盘、四方向五连判胜、交互落子 | [gobang](https://njusecourse.feishu.cn/wiki/EbV2wu0VLidff8kwPw9cWLk7n5b#doxcn8maSlXgyorxB2FLrUv1elb) |
+
+## PDF 导出
+
+各源文件按上表顺序导出为带语法高亮的单独 PDF（`pandoc` + `xelatex`，`-std=c++20` 源码），并合并为 `pdf/5-loops.pdf`。
+
+| 顺序 | 单独 PDF | 合并 PDF |
+|------|----------|----------|
+| 1 | `pdf/josephus-vector-int.pdf` | `pdf/5-loops.pdf` |
+| 2 | `pdf/josephus-vector-bool.pdf` | `pdf/5-loops.pdf` |
+| 3 | `pdf/josephus-formula.pdf` | `pdf/5-loops.pdf` |
+| 4 | `pdf/game-of-life.pdf` | `pdf/5-loops.pdf` |
+| 5 | `pdf/merge.pdf` | `pdf/5-loops.pdf` |
+| 6 | `pdf/insertion-sort.pdf` | `pdf/5-loops.pdf` |
+| 7 | `pdf/binary-insertion-sort.pdf` | `pdf/5-loops.pdf` |
+| 8 | `pdf/bubble-sort.pdf` | `pdf/5-loops.pdf` |
+| 9 | `pdf/bubble-sort-optimized.pdf` | `pdf/5-loops.pdf` |
+| 10 | `pdf/matrix-saddle.pdf` | `pdf/5-loops.pdf` |
+| 11 | `pdf/gobang.pdf` | `pdf/5-loops.pdf` |
