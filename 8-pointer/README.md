@@ -7,14 +7,14 @@
 | 顺序 | 文件名 | 简介 | 飞书链接 |
 |------|--------|------|----------|
 | 1 | `pointer.cpp` | 2.1–2.4 节：七句话的前四句，变量三要素、左值/右值、取址与解引用、改绑与经指针写入、二级指针 `int**` | [pointer](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnN3tbrQFZpixCNQ3aq0blDd) |
-| 2 | `swap-pointer.cpp` | 2.6 节：按值传参交换失败与指针参数交换成功的对照 | [swap-pointer](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnPBezDnMtdugfaCMvL1PcNf) |
+| 2 | `swap-pointer.cpp` | 2.6 节：按值传参交换失败与指针参数交换成功的对照 | [swap-pointer](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnfMLYCOefAPxaBydVF7MJNf) |
 | 3 | `rational-this.cpp` | 2.7 节：`this` 是指向当前对象的隐式指针，`return *this` 支持链式调用 | [rational-this](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnRPDITODaA9KafWJJvoomsg) |
 | 4 | `arrow-overload.cpp` | 2.7.3 节：只重载 `operator->` 时 `p->m` 可编译而 `(*p).m` 编译失败，印证"语法糖"说法的边界 | [arrow-overload](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcn3RMbcTzwenu1evZPfWD2rc) |
 | 5 | `pointer-array.cpp` | 3.1–3.3 节：数组名退化、`arr[i]` 与 `*(arr + i)` 等价、指针相减、数组名不可改绑的两个编译错误 | [pointer-array](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnPxwUvgO8VqevExasGVif5c) |
 | 6 | `selection-sort.cpp` | 3.4 节：数组形参即指针，选择排序全程用地址运算定位槽位，`const int*` 表达只读 | [selection-sort](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnBuuDFjXUB0ljAvlt67qHDd) |
-| 7 | `pointer-const.cpp` | 3.5 节：`const` 与 `*` 的四种组合，保留三个真实编译错误注释 | [pointer-const](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnj1MunZ9jE9fGk1C6x9MV5f) |
-| 8 | `selection-sort-new.cpp` | 4.2 节：运行时读入长度，`new int[len]` 与 `delete[]` 配对管理自由存储区数组 | [selection-sort-new](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnSPa6KKTSImcfUzXo5EhP5b) |
-| 9 | `selection-sort-leak.cpp` | 4.3 节（WRONG）：提前 `return 1` 跳过 `delete[]` 造成内存泄漏 | [selection-sort-leak](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcngAizIruPlTVMi599VQwbvR) |
+| 7 | `pointer-const.cpp` | 3.5 节：`const` 与 `*` 的四种组合，保留三个真实编译错误注释 | [pointer-const](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnNudsPOQjLqSWzx9ZPhjxbc) |
+| 8 | `selection-sort-new.cpp` | 4.2 节：运行时读入长度，`new int[len]` 与 `delete[]` 配对管理自由存储区数组 | [selection-sort-new](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnNuyvPbOhGMCfO5hzf0s36b) |
+| 9 | `selection-sort-leak.cpp` | 4.3 节（WRONG）：提前 `return 1` 跳过 `delete[]` 造成内存泄漏 | [selection-sort-leak](https://njusecourse.feishu.cn/wiki/BvRSw7ZinigWeGkMbLFcnsADnGd#doxcnYJs1JTBBA0hNlDxfwwjBhe) |
 
 ## 编译与运行
 
