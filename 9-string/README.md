@@ -42,3 +42,26 @@ g++ -std=c++20 -Wall -Wextra -Wpedantic -c string-view-dangling.cpp -o string-vi
 
 - `pt-param-copy.cpp`：讲义未给出预期输出块，程序按 8.1 节的描述打印 `hello`。
 - `string-view-dangling.cpp`：`-c` 编译零警告；三个示例的生命周期错误不在编译期暴露，与 11.4 节“编译器不会为这三处都报警”的说明一致。
+
+## PDF 导出
+
+各源文件按上表顺序导出为带语法高亮的单独 PDF（`pandoc` + `xelatex`，`-V CJKmainfont="Microsoft YaHei"`），并合并为 `pdf/9-string.pdf`；导出脚本见 `export_pdf.py`。头文件与同名 `.cpp` 的 PDF 重名，故头文件的单独 PDF 记为 `tiny-string-move-h.pdf`。
+
+| 顺序 | 单独 PDF | 合并 PDF |
+|------|----------|----------|
+| 1 | `pdf/string-value-semantics.pdf` | `pdf/9-string.pdf` |
+| 2 | `pdf/tiny-string-alloc.pdf` | `pdf/9-string.pdf` |
+| 3 | `pdf/tiny-string-dtor.pdf` | `pdf/9-string.pdf` |
+| 4 | `pdf/tiny-string-copy.pdf` | `pdf/9-string.pdf` |
+| 5 | `pdf/tiny-string-assign.pdf` | `pdf/9-string.pdf` |
+| 6 | `pdf/pt-param-copy.pdf` | `pdf/9-string.pdf` |
+| 7 | `pdf/tiny-string-move-h.pdf` | `pdf/9-string.pdf` |
+| 8 | `pdf/tiny-string-move.pdf` | `pdf/9-string.pdf` |
+| 9 | `pdf/chat-message-zero.pdf` | `pdf/9-string.pdf` |
+| 10 | `pdf/print-text-copy.pdf` | `pdf/9-string.pdf` |
+| 11 | `pdf/print-text-ref.pdf` | `pdf/9-string.pdf` |
+| 12 | `pdf/print-text-view.pdf` | `pdf/9-string.pdf` |
+| 13 | `pdf/field-view.pdf` | `pdf/9-string.pdf` |
+| 14 | `pdf/string-view-dangling.pdf` | `pdf/9-string.pdf` |
+
+14 个单独 PDF 共 18 页，与合并 PDF 的页数一致。
