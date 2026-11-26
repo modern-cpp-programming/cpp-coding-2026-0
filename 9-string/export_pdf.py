@@ -10,7 +10,7 @@ BASE = Path(r"D:\Courses\cpp\cpp-coding-2026-0\9-string")
 PDF_DIR = BASE / "pdf"
 PDF_DIR.mkdir(exist_ok=True)
 
-# Order as they appear in the README table (header precedes the program that includes it)
+# Order as they appear in the README table (document order of the lecture)
 SOURCE_FILES = [
     "string-value-semantics.cpp",
     "tiny-string-alloc.cpp",
@@ -18,8 +18,8 @@ SOURCE_FILES = [
     "tiny-string-copy.cpp",
     "tiny-string-assign.cpp",
     "pt-param-copy.cpp",
-    "tiny-string-move.h",
     "tiny-string-move.cpp",
+    "tiny-string-move.h",
     "chat-message-zero.cpp",
     "print-text-copy.cpp",
     "print-text-ref.cpp",

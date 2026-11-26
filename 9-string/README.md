@@ -12,8 +12,8 @@
 | 4 | `tiny-string-copy.cpp` | 6.1 节：自定义复制构造函数为新对象申请独立存储并复制字符，消除浅拷贝导致的双重释放 | [tiny-string-copy](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnU8j7KxeND8cpi55Q8WtCPe) |
 | 5 | `tiny-string-assign.cpp` | 7.4 节：复制赋值先检查自赋值、先把新数组备好再释放旧数组，失败时原对象不变（强异常保证） | [tiny-string-assign](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcn1GogERX9ingb6tb4uS7rbW) |
 | 6 | `pt-param-copy.cpp` | 8.1 节：按值传参必须复制形参，一次调用包含一次分配、一次复制与一次释放——移动语义的动机 | [pt-param-copy](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnziGbFsiOAX9HBsidg9mjhe) |
-| 7 | `tiny-string-move.h` | 9.1 节：Rule of Five 的完整形态，析构、复制构造、复制赋值、移动构造、移动赋值齐备，移动用 `std::exchange` 取走资源并把源对象置空 | [tiny-string-move.h](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnbLXqeiQ7ZetOAmiPzuUNre) |
-| 8 | `tiny-string-move.cpp` | 8.4 节：演示移动构造与移动赋值，移动后源对象的 `size()` 为 0、文本为空；包含上表头文件 | [tiny-string-move](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnuBjVqiUotpAjdByCkkoXaf) |
+| 7 | `tiny-string-move.cpp` | 8.4 节：演示移动构造与移动赋值，移动后源对象的 `size()` 为 0、文本为空；包含第 9.1 节的头文件 | [tiny-string-move](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnuBjVqiUotpAjdByCkkoXaf) |
+| 8 | `tiny-string-move.h` | 9.1 节：Rule of Five 的完整形态，析构、复制构造、复制赋值、移动构造、移动赋值齐备，移动用 `std::exchange` 取走资源并把源对象置空 | [tiny-string-move.h](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnbLXqeiQ7ZetOAmiPzuUNre) |
 | 9 | `chat-message-zero.cpp` | 10.2 节：以两个 `std::string` 成员组合出 `ChatMessage`，不写任何特殊成员函数，资源安全由成员类型负责（Rule of Zero） | [chat-message-zero](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnJCb0UXIHxCUCAkbyIp5B9f) |
 | 10 | `print-text-copy.cpp` | 11.2 节：形参为 `std::string`，左值实参与字符串字面量各付一次分配与复制 | [print-text-copy](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnJKy3wYO5YCiWJAICXWur1g) |
 | 11 | `print-text-ref.cpp` | 11.2 节：形参改为 `const std::string&`，左值只绑定不复制，但字面量仍要构造临时对象 | [print-text-ref](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnDqNYDRvzdxoINTemlFgkbd) |
@@ -38,7 +38,7 @@ g++ -std=c++20 -Wall -Wextra -Wpedantic -c string-view-dangling.cpp -o string-vi
 
 ## 输出核对
 
-12 个可运行程序均以 `g++ -std=c++20 -Wall -Wextra` 编译通过且零警告，运行输出与讲义“预期输出”逐字一致（含 `tiny-string-move.cpp` 第三行末尾的空格）。两处例外：
+12 个可运行程序均以 `g++ -std=c++20 -Wall -Wextra` 编译通过且零警告，运行输出与讲义“预期输出”逐字一致（含 `tiny-string-move.cpp` 第三行末尾的空格）。另有两点需要说明：
 
 - `pt-param-copy.cpp`：讲义未给出预期输出块，程序按 8.1 节的描述打印 `hello`。
 - `string-view-dangling.cpp`：`-c` 编译零警告；三个示例的生命周期错误不在编译期暴露，与 11.4 节“编译器不会为这三处都报警”的说明一致。
@@ -55,8 +55,8 @@ g++ -std=c++20 -Wall -Wextra -Wpedantic -c string-view-dangling.cpp -o string-vi
 | 4 | `pdf/tiny-string-copy.pdf` | `pdf/9-string.pdf` |
 | 5 | `pdf/tiny-string-assign.pdf` | `pdf/9-string.pdf` |
 | 6 | `pdf/pt-param-copy.pdf` | `pdf/9-string.pdf` |
-| 7 | `pdf/tiny-string-move-h.pdf` | `pdf/9-string.pdf` |
-| 8 | `pdf/tiny-string-move.pdf` | `pdf/9-string.pdf` |
+| 7 | `pdf/tiny-string-move.pdf` | `pdf/9-string.pdf` |
+| 8 | `pdf/tiny-string-move-h.pdf` | `pdf/9-string.pdf` |
 | 9 | `pdf/chat-message-zero.pdf` | `pdf/9-string.pdf` |
 | 10 | `pdf/print-text-copy.pdf` | `pdf/9-string.pdf` |
 | 11 | `pdf/print-text-ref.pdf` | `pdf/9-string.pdf` |
