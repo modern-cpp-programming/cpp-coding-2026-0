@@ -12,10 +12,8 @@ int main() {
   // Store the numbers of the soldiers who are still alive.
   std::vector<int> soldiers;
 
-  int number{1};
-  while (number <= n) {
+  for (int number{1}; number <= n; number++) {
     soldiers.push_back(number);
-    ++number;
   }
 
   // The first soldier to be killed is soldier 2, which is at index 1.
@@ -30,7 +28,7 @@ int main() {
     victim = (victim + 1) % soldiers.size();
   }
 
-  std::cout << std::format("Last remaining soldier: {}\n", soldiers.front());
+  std::cout << std::format("{} : {}\n", n, soldiers.front());
 
   return 0;
 }
