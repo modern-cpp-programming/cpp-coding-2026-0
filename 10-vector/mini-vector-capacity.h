@@ -1,0 +1,118 @@
+#ifndef MINI_VECTOR_CAPACITY_H
+#define MINI_VECTOR_CAPACITY_H
+
+#include <cstddef>
+#include <memory>
+#include <utility>
+
+class MiniVector {
+public:
+  MiniVector() = default;
+
+  MiniVector(const MiniVector& other)
+    : size_{other.size_},
+      capacity_{other.size_},
+      data_{capacity_ == 0 ? nullptr : std::allocator<int>{}.allocate(capacity_)} {
+    for (std::size_t i{0}; i < size_; ++i) {
+      std::construct_at(data_ + i, other.data_[i]);
+    }
+  }
+
+  MiniVector& operator=(const MiniVector& other) {
+    if (this != &other) {
+      MiniVector replacement{other};
+      swap(replacement);
+    }
+    return *this;
+  }
+
+  MiniVector(MiniVector&& other) noexcept
+    : size_{std::exchange(other.size_, 0)},
+      capacity_{std::exchange(other.capacity_, 0)},
+      data_{std::exchange(other.data_, nullptr)} {}
+
+  MiniVector& operator=(MiniVector&& other) noexcept {
+    if (this != &other) {
+      release_storage();
+      size_ = std::exchange(other.size_, 0);
+      capacity_ = std::exchange(other.capacity_, 0);
+      data_ = std::exchange(other.data_, nullptr);
+    }
+    return *this;
+  }
+
+  ~MiniVector() {
+    release_storage();
+  }
+
+  void reserve(std::size_t new_capacity) {
+    if (new_capacity <= capacity_) {
+      return;
+    }
+
+    int* replacement{std::allocator<int>{}.allocate(new_capacity)};
+    for (std::size_t i{0}; i < size_; ++i) {
+      std::construct_at(replacement + i, std::move_if_noexcept(data_[i]));
+    }
+
+    release_storage();
+
+    data_ = replacement;
+    capacity_ = new_capacity;
+  }
+
+  void push_back(int value) {
+    if (size_ == capacity_) {
+      reserve(capacity_ == 0 ? 1 : capacity_ * 2);
+    }
+
+    std::construct_at(data_ + size_, value);
+    ++size_;
+  }
+
+  void swap(MiniVector& other) noexcept {
+    std::swap(size_, other.size_);
+    std::swap(capacity_, other.capacity_);
+    std::swap(data_, other.data_);
+  }
+
+  int& operator[](std::size_t index) noexcept {
+    return data_[index];
+  }
+
+  const int& operator[](std::size_t index) const noexcept {
+    return data_[index];
+  }
+
+  std::size_t size() const noexcept {
+    return size_;
+  }
+
+  std::size_t capacity() const noexcept {
+    return capacity_;
+  }
+
+  bool empty() const noexcept {
+    return size_ == 0;
+  }
+
+private:
+  void release_storage() noexcept {
+    for (std::size_t i{0}; i < size_; ++i) {
+      std::destroy_at(data_ + i);
+    }
+
+    if (data_ != nullptr) {
+      std::allocator<int>{}.deallocate(data_, capacity_);
+    }
+
+    data_ = nullptr;
+    capacity_ = 0;
+  }
+
+  std::size_t size_{};
+  std::size_t capacity_{};
+  int* data_{};
+};
+
+#endif  // MINI_VECTOR_CAPACITY_H
