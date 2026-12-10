@@ -40,4 +40,5 @@ void show(TinyString copy) {
 int main() {
   TinyString text{"hello"};
   show(text);
+  std::cout << "after call: " << text.c_str() << '\n';
 }

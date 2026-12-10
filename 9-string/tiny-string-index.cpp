@@ -1,6 +1,7 @@
 #include <cstddef>
 #include <cstring>
 #include <iostream>
+#include <stdexcept>
 
 class TinyString {
 public:
@@ -28,6 +29,20 @@ public:
     return data_[index];
   }
 
+  char& at(std::size_t index) {
+    if (index >= size_) {
+      throw std::out_of_range{"TinyString::at: index out of range"};
+    }
+    return data_[index];
+  }
+
+  const char& at(std::size_t index) const {
+    if (index >= size_) {
+      throw std::out_of_range{"TinyString::at: index out of range"};
+    }
+    return data_[index];
+  }
+
   const char* c_str() const noexcept {
     return data_;
   }
@@ -42,7 +57,9 @@ private:
 };
 
 void show(const TinyString& text) {
-  std::cout << "copy: " << text.c_str() << '\n';
+  std::cout << "copy: " << text.c_str()
+            << ", text[0] = " << text[0]
+            << ", text.at(1) = " << text.at(1) << '\n';
 }
 
 int main() {
@@ -54,4 +71,23 @@ int main() {
   std::cout << "first:  " << first.c_str() << '\n';
   std::cout << "second: " << second.c_str() << '\n';
   show(second);
+
+  std::cout << "second.at(1): " << second.at(1) << '\n';
+
+  try {
+    const char& tail = second.at(3);
+    std::cout << "second.at(3) = [" << tail << ']' << '\n';
+  } catch (const std::out_of_range& error) {
+    std::cout << "second.at(3) throws: " << error.what() << '\n';
+  }
+
+  try {
+    const char& back = second.at(-1);
+    std::cout << "second.at(-1) = [" << back << ']' << '\n';
+  } catch (const std::out_of_range& error) {
+    std::cout << "second.at(-1) throws: " << error.what() << '\n';
+  }
+
+  std::cout << "static_cast<std::size_t>(-1) = "
+            << static_cast<std::size_t>(-1) << '\n';
 }
