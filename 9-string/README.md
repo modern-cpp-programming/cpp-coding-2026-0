@@ -14,10 +14,10 @@
 | 6 | `pt-param-copy.cpp` | 8.1 节：`show(TinyString copy)` 按值传参，形参 `copy` 与 `main` 的 `text` 各有自己的数组；调用后 `text` 仍要读，这次复制省不掉 | [pt-param-copy](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnnKBEpCjjD3r90GNFfl7sWh) |
 | 7 | `tiny-string-copy-cost.cpp` | 8.2.1 节：给已有对象赋一个临时对象，`trace` 打出三步——构造临时对象、复制赋值、临时对象析构，字符被写了两遍 | [tiny-string-copy-cost](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnD1yl0UBBHmbWmXwYHBpksg) |
 | 8 | `swap-copy.cpp` | 8.2.2 节：C++11 之前的 `std::swap` 就是三步复制——一次复制构造加两次复制赋值，与手写的 `swap_step_by_step` 调用记录完全相同 | [swap-copy](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnI9mH5NpD4TyMncM3kqoxeh) |
-| 9 | `tiny-string-return.cpp` | 8.2.3 节：`operator+` 以私有构造一次分配、两次 `memcpy` 造出新串，返回时仍整串复制一遍；用于量最坏情况，须加 `-fno-elide-constructors` | [tiny-string-return](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnu9Fa59CPuj2128PRwK1xDb) |
+| 9 | `tiny-string-return.cpp` | 8.2.3 节：`operator+` 以私有构造一次分配、两次 `memcpy` 造出新串，返回时仍整串复制一遍；文件头注明须加 `-fno-elide-constructors` | [tiny-string-return](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnXgf97QPv7S4UQNI7xcSPSe) |
 | 10 | `tiny-string-move-cost.cpp` | 8.3.1 节：同一处赋值补上移动赋值，调用记录从 `Copy Assignment` 变成 `Move Assignment`，临时对象不再引出第二个数组 | [tiny-string-move-cost](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnCPXbOVOZhKYqfehMTjKYHh) |
 | 11 | `swap-move.cpp` | 8.3.2 节：手写三复制、`swap_by_move` 与 `std::swap` 三组记录对照——后两者都是 `Move Constructor` 加两次 `Move Assignment` | [swap-move](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnTkiFILSw9C8PntKXF8OXzb) |
-| 12 | `tiny-string-return-move.cpp` | 8.3.3 节：类补上移动构造后，返回那一步从 `Copy Constructor` 变成 `Move Constructor`；默认编译下 NRVO 让这一行也消失（8.6 节） | [tiny-string-return-move](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnRXPq4qw9vACuFpo2KgCbub) |
+| 12 | `tiny-string-return-move.cpp` | 8.3.3 节：类补上移动构造后，返回那一步从 `Copy Constructor` 变成 `Move Constructor`；默认编译下 NRVO 让这一行也消失（8.6 节） | [tiny-string-return-move](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnptLfFVdg346eVIcHOXcBmg) |
 | 13 | `tiny-string-move.h` | 9.1 节：Rule of Five 的完整形态，析构、复制构造、复制赋值、移动构造、移动赋值齐备，移动用 `std::exchange` 取走资源并把源对象置空 | [tiny-string-move.h](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnbLXqeiQ7ZetOAmiPzuUNre) |
 | 14 | `chat-message-zero.cpp` | 10.2 节：以两个 `std::string` 成员组合出 `ChatMessage`，不写任何特殊成员函数，资源安全由成员类型负责（Rule of Zero） | [chat-message-zero](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnJCb0UXIHxCUCAkbyIp5B9f) |
 | 15 | `tiny-string-index.cpp` | 11.1 节：一对 `operator[]` 与一对 `at()`，const 与非 const 分别借出可写与只读引用；`at(3)` 与 `at(-1)` 越界抛 `std::out_of_range`，`-1` 先转成 `18446744073709551615` | [tiny-string-index](https://njusecourse.feishu.cn/wiki/AeP3wITOriW6BakzhV8cW8ZUnee#doxcnTOFnxVUSKiT5nTGlJTR5cd) |
@@ -54,7 +54,7 @@ g++ -std=c++20 -Wall -Wextra -Wpedantic -fno-elide-constructors tiny-string-retu
 g++ -std=c++20 -Wall -Wextra -Wpedantic -fno-elide-constructors tiny-string-return-move.cpp -o tiny-string-return-move
 ```
 
-`string-view-dangling.cpp` 没有 `main`，只做编译检查：
+两个文件开头各有一段 `// Build note` 注释，提示的正是这条编译选项。`string-view-dangling.cpp` 没有 `main`，只做编译检查：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra -Wpedantic -c string-view-dangling.cpp -o string-view-dangling.o

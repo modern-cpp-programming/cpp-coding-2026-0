@@ -1,3 +1,6 @@
+// Build note: compile with -fno-elide-constructors. Without it, NRVO removes
+// the very move on return that this example is meant to show.
+
 #include <cstddef>
 #include <cstring>
 #include <iostream>

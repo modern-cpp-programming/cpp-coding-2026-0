@@ -1,3 +1,6 @@
+// Build note: compile with -fno-elide-constructors. Without it, NRVO (or the
+// implicit move) removes the very copy on return that this example shows.
+
 #include <cstddef>
 #include <cstring>
 #include <iostream>
